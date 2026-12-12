@@ -60,7 +60,6 @@ class MyFrame extends Frame implements Runnable
     }
 }
 
-
 public class AnimationDemo 
 {
     public static void main(String[] youMe) 
